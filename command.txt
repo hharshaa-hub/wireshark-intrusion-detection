@@ -1,0 +1,6 @@
+ip a
+ipconfig
+nmap -sS <target-ip>
+nmap -sV <target-ip>
+nmap -sS -Pn <target-ip>
+wireshark
