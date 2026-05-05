@@ -85,6 +85,8 @@ The absence of responses suggests that the target system firewall is actively bl
 ## 📸 Screenshots
 
 Screenshots of packet capture and analysis are available in the `screenshots/` folder.
+<img width="1250" height="313" alt="image" src="https://github.com/user-attachments/assets/59970ff6-ced7-4344-a8a2-574971512c2b" />
+
 
 ---
 
